@@ -19,6 +19,10 @@
           {
             "type": "command",
             "command": "bash .claude/hooks/lint-frontend.sh"
+          },
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/run-backend-tests.sh"
           }
         ]
       }
@@ -30,6 +34,10 @@
           {
             "type": "command",
             "command": "bash .claude/hooks/block-secrets.sh"
+          },
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/block-legacy-src.sh"
           }
         ]
       },
