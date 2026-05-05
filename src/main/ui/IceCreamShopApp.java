@@ -16,6 +16,7 @@ import java.util.Scanner;
 public class IceCreamShopApp {
     private static final String JSON_STORE = "./data/orderqueue.json";
     private OrderQueue orderQueue;
+    private OrderProcessor orderProcessor;
     private List<Flavor> availableFlavors;
     private List<Topping> availableToppings;
     private List<Size> availableSizes;
@@ -87,32 +88,15 @@ public class IceCreamShopApp {
      */
     private void init() {
         orderQueue = new OrderQueue();
+        orderProcessor = new OrderProcessor(orderQueue);
         input = new Scanner(System.in);
         input.useDelimiter("\r?\n|\r");
         jsonWriter = new JsonWriter(JSON_STORE);
         jsonReader = new JsonReader(JSON_STORE);
 
-        // Initialize available flavors
-        availableFlavors = new ArrayList<>();
-        availableFlavors.add(new Flavor("Vanilla", 3.50));
-        availableFlavors.add(new Flavor("Chocolate", 4.00));
-        availableFlavors.add(new Flavor("Strawberry", 3.75));
-        availableFlavors.add(new Flavor("Mint Chocolate Chip", 4.25));
-        availableFlavors.add(new Flavor("Cookie Dough", 4.50));
-
-        // Initialize available toppings
-        availableToppings = new ArrayList<>();
-        availableToppings.add(new Topping("Sprinkles", 0.50));
-        availableToppings.add(new Topping("Nuts", 1.00));
-        availableToppings.add(new Topping("Chocolate Chips", 0.75));
-        availableToppings.add(new Topping("Berries", 0.25));
-        availableToppings.add(new Topping("Waffle", 0.50));
-
-        // Initialize available sizes
-        availableSizes = new ArrayList<>();
-        availableSizes.add(new Size("Small", 1.0));
-        availableSizes.add(new Size("Medium", 1.25));
-        availableSizes.add(new Size("Large", 1.5));
+        availableFlavors = new ArrayList<>(MenuConfig.defaultFlavors());
+        availableToppings = new ArrayList<>(MenuConfig.defaultToppings());
+        availableSizes = new ArrayList<>(MenuConfig.defaultSizes());
     }
 
     /**
@@ -273,7 +257,7 @@ public class IceCreamShopApp {
 
         Order order = orderQueue.findOrderById(orderId);
         if (order != null && !order.isCompleted()) {
-            orderQueue.completeOrder(orderId);
+            orderProcessor.completeOrder(orderId);
             System.out.println("Order #" + orderId + " marked as completed.");
         } else {
             System.out.println("Order not found or already completed.");
@@ -297,7 +281,7 @@ public class IceCreamShopApp {
 
         Order order = orderQueue.findOrderById(orderId);
         if (order != null && !order.isCompleted()) {
-            orderQueue.cancelOrder(orderId);
+            orderProcessor.cancelOrder(orderId);
             System.out.println("Order #" + orderId + " has been cancelled.");
         } else {
             System.out.println("Order not found or already completed.");

@@ -1,0 +1,241 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoops — home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: 
+        - generic [ref=e7]: Scoops
+      - generic [ref=e8]:
+        - link "Menu" [ref=e9] [cursor=pointer]:
+          - /url: /menu
+        - link "Queue" [ref=e10] [cursor=pointer]:
+          - /url: /queue
+      - link "Order Now" [ref=e11] [cursor=pointer]:
+        - /url: /order
+        - text: Order Now
+        - generic [ref=e12]: 
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - generic [ref=e19]: Live queue
+            - heading "The line" [level=1] [ref=e21]
+          - generic [ref=e22]: Live · WebSocket
+        - paragraph [ref=e24]: Every order shows up the moment it's placed. When a cone is ready, it moves to the right column automatically.
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e29]: 
+          - generic [ref=e30]:
+            - generic [ref=e31]: "3"
+            - generic [ref=e32]: In queue
+        - generic [ref=e33]:
+          - generic [ref=e35]: 
+          - generic [ref=e36]:
+            - generic [ref=e37]: 4m
+            - generic [ref=e38]: Avg prep
+        - generic [ref=e39]:
+          - generic [ref=e41]: 
+          - generic [ref=e42]:
+            - generic [ref=e43]: "2"
+            - generic [ref=e44]: Done today
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - heading "In the kitchen" [level=2] [ref=e48]:
+              - generic [ref=e50]: 
+              - text: In the kitchen
+            - generic [ref=e51]: "3"
+          - generic [ref=e52]:
+            - article [ref=e53]:
+              - img "Mint chocolate chip ice cream scoop" [ref=e55]
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - generic [ref=e58]:
+                    - generic [ref=e59]:
+                      - generic [ref=e60]: "#1024"
+                      - generic [ref=e61]:
+                        - generic [ref=e62]: 
+                        - text: 4m
+                    - heading "Maya" [level=3] [ref=e63]
+                    - generic [ref=e64]: Mint Chocolate Chip · Medium · Chocolate Chips
+                  - generic [ref=e65]: $6.25
+                - generic [ref=e66]:
+                  - generic [ref=e67]:
+                    - generic [ref=e68]: 
+                    - text: Pickup 03:20
+                  - generic [ref=e69]:
+                    - button "Cancel order" [ref=e70]:
+                      - generic [ref=e71]: 
+                    - button "Done" [ref=e72] [cursor=pointer]:
+                      - generic [ref=e73]: 
+                      - text: Done
+            - article [ref=e74]:
+              - img "Strawberry ice cream with real berries" [ref=e76]
+              - generic [ref=e77]:
+                - generic [ref=e78]:
+                  - generic [ref=e79]:
+                    - generic [ref=e80]:
+                      - generic [ref=e81]: "#1025"
+                      - generic [ref=e82]:
+                        - generic [ref=e83]: 
+                        - text: 7m
+                    - heading "Devon" [level=3] [ref=e84]
+                    - generic [ref=e85]: Strawberry · Small · Berries, Waffle Pieces
+                  - generic [ref=e86]: $4.50
+                - generic [ref=e87]:
+                  - generic [ref=e88]:
+                    - generic [ref=e89]: 
+                    - text: Pickup 03:23
+                  - generic [ref=e90]:
+                    - button "Cancel order" [ref=e91]:
+                      - generic [ref=e92]: 
+                    - button "Done" [ref=e93] [cursor=pointer]:
+                      - generic [ref=e94]: 
+                      - text: Done
+            - article [ref=e95]:
+              - img "Cookie dough ice cream with chunks" [ref=e97]
+              - generic [ref=e98]:
+                - generic [ref=e99]:
+                  - generic [ref=e100]:
+                    - generic [ref=e101]:
+                      - generic [ref=e102]: "#1026"
+                      - generic [ref=e103]:
+                        - generic [ref=e104]: 
+                        - text: 11m
+                    - heading "Priya" [level=3] [ref=e105]
+                    - generic [ref=e106]: Cookie Dough · Large · Sprinkles, Chocolate Chips +1
+                  - generic [ref=e107]: $9.75
+                - generic [ref=e108]:
+                  - generic [ref=e109]:
+                    - generic [ref=e110]: 
+                    - text: Pickup 03:27
+                  - generic [ref=e111]:
+                    - button "Cancel order" [ref=e112]:
+                      - generic [ref=e113]: 
+                    - button "Done" [ref=e114] [cursor=pointer]:
+                      - generic [ref=e115]: 
+                      - text: Done
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - heading "Ready for pickup" [level=2] [ref=e118]:
+              - generic [ref=e120]: 
+              - text: Ready for pickup
+            - generic [ref=e121]: "2"
+          - generic [ref=e122]:
+            - article [ref=e123]:
+              - img "Rich chocolate ice cream, close-up" [ref=e125]
+              - generic [ref=e126]:
+                - generic [ref=e127]:
+                  - generic [ref=e128]:
+                    - generic [ref=e129]:
+                      - generic [ref=e130]: "#1021"
+                      - generic [ref=e131]:
+                        - generic [ref=e132]: 
+                        - text: Ready
+                    - heading "Noah" [level=3] [ref=e133]
+                    - generic [ref=e134]: Chocolate · Medium · Chocolate Chips, Caramel Drizzle
+                  - generic [ref=e135]: $6.88
+                - generic [ref=e137]:
+                  - generic [ref=e138]: 
+                  - text: Pickup 03:03
+            - article [ref=e139]:
+              - img "Vanilla bean ice cream scoop, overhead" [ref=e141]
+              - generic [ref=e142]:
+                - generic [ref=e143]:
+                  - generic [ref=e144]:
+                    - generic [ref=e145]:
+                      - generic [ref=e146]: "#1020"
+                      - generic [ref=e147]:
+                        - generic [ref=e148]: 
+                        - text: Ready
+                    - heading "Rafael" [level=3] [ref=e149]
+                    - generic [ref=e150]: Vanilla · Small · Sprinkles
+                  - generic [ref=e151]: $4.00
+                - generic [ref=e153]:
+                  - generic [ref=e154]: 
+                  - text: Pickup 03:09
+  - contentinfo [ref=e155]:
+    - generic [ref=e156]:
+      - generic [ref=e157]:
+        - generic [ref=e158]:
+          - link "Scoops" [ref=e159] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e160]: 
+            - generic [ref=e161]: Scoops
+          - paragraph [ref=e162]: Small-batch ice cream, pre-ordered and ready when you are. Handmade daily.
+          - form "Newsletter signup" [ref=e163]:
+            - generic [ref=e164]:
+              - generic [ref=e165]: Email
+              - textbox "Email" [ref=e166]:
+                - /placeholder: you@example.com
+            - button "Subscribe" [ref=e167] [cursor=pointer]:
+              - generic [ref=e168]: 
+          - generic [ref=e169]:
+            - link "Instagram" [ref=e170] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e171]: 
+            - link "TikTok" [ref=e172] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e173]: 
+            - link "X" [ref=e174] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e175]: 
+            - link "YouTube" [ref=e176] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e177]: 
+        - generic [ref=e178]:
+          - heading "Shop" [level=4] [ref=e179]
+          - list [ref=e180]:
+            - listitem [ref=e181]:
+              - link "Menu" [ref=e182] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e183]:
+              - link "Order now" [ref=e184] [cursor=pointer]:
+                - /url: /order
+            - listitem [ref=e185]:
+              - link "Queue status" [ref=e186] [cursor=pointer]:
+                - /url: /queue
+            - listitem [ref=e187]:
+              - link "Gift cards" [ref=e188] [cursor=pointer]:
+                - /url: /menu
+        - generic [ref=e189]:
+          - heading "Company" [level=4] [ref=e190]
+          - list [ref=e191]:
+            - listitem [ref=e192]:
+              - link "Our story" [ref=e193] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e194]:
+              - link "Locations" [ref=e195] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e196]:
+              - link "Press" [ref=e197] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e198]:
+              - link "Careers" [ref=e199] [cursor=pointer]:
+                - /url: /menu
+        - generic [ref=e200]:
+          - heading "Support" [level=4] [ref=e201]
+          - list [ref=e202]:
+            - listitem [ref=e203]:
+              - link "Help center" [ref=e204] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e205]:
+              - link "Contact" [ref=e206] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e207]:
+              - link "Accessibility" [ref=e208] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e209]:
+              - link "FAQ" [ref=e210] [cursor=pointer]:
+                - /url: /menu
+      - generic [ref=e211]:
+        - generic [ref=e212]:
+          - generic [ref=e213]: Kitchen open
+          - generic [ref=e215]: © 2026 Scoops · Handmade daily
+        - generic [ref=e216]:
+          - link "Privacy" [ref=e217] [cursor=pointer]:
+            - /url: "#"
+          - link "Terms" [ref=e218] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=e219]: v2.0

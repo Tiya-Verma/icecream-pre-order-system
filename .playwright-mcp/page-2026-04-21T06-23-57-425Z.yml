@@ -1,0 +1,91 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoop home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e11]: Scoop
+        - generic [ref=e12]: Est. '26
+      - generic [ref=e13]:
+        - link "Order" [ref=e14] [cursor=pointer]:
+          - /url: /order
+          - generic [ref=e17]:
+            - img [ref=e18]
+            - generic [ref=e21]: Order
+        - link "Queue" [ref=e22] [cursor=pointer]:
+          - /url: /queue
+          - generic [ref=e24]:
+            - img [ref=e25]
+            - generic [ref=e30]: Queue
+        - link "Menu" [ref=e31] [cursor=pointer]:
+          - /url: /menu
+          - generic [ref=e33]:
+            - img [ref=e34]
+            - generic [ref=e36]: Menu
+      - link "Pre-order" [ref=e37] [cursor=pointer]:
+        - /url: /order
+        - img [ref=e38]
+        - text: Pre-order
+  - main [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - heading "Build your cone" [level=1] [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - img [ref=e48]
+              - text: ~3 min
+            - generic [ref=e51]: Kitchen open
+        - paragraph [ref=e53]: Pick one scoop — we'll start churning the moment you submit.
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - button "Flavor step" [ref=e57]:
+              - generic [ref=e58]: "1"
+              - generic [ref=e59]: Flavor
+            - button "Size step" [ref=e61]:
+              - generic [ref=e62]: "2"
+              - generic [ref=e63]: Size
+            - button "Toppings step" [ref=e65]:
+              - generic [ref=e66]: "3"
+              - generic [ref=e67]: Toppings
+            - button "Details step" [ref=e69]:
+              - generic [ref=e70]: "4"
+              - generic [ref=e71]: Details
+          - generic [ref=e74]:
+            - heading "Pick a flavor" [level=2] [ref=e75]
+            - paragraph [ref=e76]: Handmade this morning. Limited daily batches.
+          - navigation [ref=e83]:
+            - button "Previous step" [disabled] [ref=e84] [cursor=pointer]:
+              - img [ref=e85]
+              - text: Back
+            - button "Continue" [disabled] [ref=e87]:
+              - text: Continue
+              - img [ref=e88]
+        - complementary [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e94]:
+                  - img [ref=e95]
+                  - text: Your cone
+                - generic [ref=e98]: Live preview
+              - img "Empty ice cream cone" [ref=e100]
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - generic [ref=e112]: Flavor
+                - generic [ref=e113]: —
+              - generic [ref=e114]:
+                - generic [ref=e115]: Size
+                - generic [ref=e116]: —
+              - generic [ref=e117]:
+                - generic [ref=e118]: Toppings
+                - generic [ref=e119]: None yet
+            - generic [ref=e120]:
+              - generic [ref=e121]: Total
+              - generic [ref=e122]: $0.00
+  - contentinfo [ref=e123]:
+    - generic [ref=e124]: © 2026 Scoop · Handmade daily
+    - generic [ref=e125]:
+      - generic [ref=e126]: Kitchen open
+      - generic [ref=e128]: v2.0

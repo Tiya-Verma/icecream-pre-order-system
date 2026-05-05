@@ -30,6 +30,7 @@ public class IceCreamShopAppGUI extends JFrame implements ActionListener {
     private static final int HEIGHT = 800;
 
     private OrderQueue orderQueue;
+    private OrderProcessor orderProcessor;
     private List<Flavor> availableFlavors;
     private List<Topping> availableToppings;
     private List<Size> availableSizes;
@@ -74,30 +75,13 @@ public class IceCreamShopAppGUI extends JFrame implements ActionListener {
      */
     private void initializeData() {
         orderQueue = new OrderQueue();
+        orderProcessor = new OrderProcessor(orderQueue);
         jsonWriter = new JsonWriter(JSON_STORE);
         jsonReader = new JsonReader(JSON_STORE);
 
-        // Initialize available flavors
-        availableFlavors = new ArrayList<>();
-        availableFlavors.add(new Flavor("Vanilla", 3.50));
-        availableFlavors.add(new Flavor("Chocolate", 4.00));
-        availableFlavors.add(new Flavor("Strawberry", 3.75));
-        availableFlavors.add(new Flavor("Mint Chocolate Chip", 4.25));
-        availableFlavors.add(new Flavor("Cookie Dough", 4.50));
-
-        // Initialize available toppings
-        availableToppings = new ArrayList<>();
-        availableToppings.add(new Topping("Sprinkles", 0.50));
-        availableToppings.add(new Topping("Marshmallow", 1.00));
-        availableToppings.add(new Topping("Chocolate Drizzle", 0.75));
-        availableToppings.add(new Topping("Berries", 0.25));
-        availableToppings.add(new Topping("Waffle", 0.50));
-
-        // Initialize available sizes
-        availableSizes = new ArrayList<>();
-        availableSizes.add(new Size("Small", 1.0));
-        availableSizes.add(new Size("Medium", 1.25));
-        availableSizes.add(new Size("Large", 1.5));
+        availableFlavors = new ArrayList<>(MenuConfig.defaultFlavors());
+        availableToppings = new ArrayList<>(MenuConfig.defaultToppings());
+        availableSizes = new ArrayList<>(MenuConfig.defaultSizes());
     }
 
     /**
@@ -599,7 +583,7 @@ public class IceCreamShopAppGUI extends JFrame implements ActionListener {
             String orderIdStr = selectedOption.split(" - ")[0].replace("Order #", "");
             int orderId = Integer.parseInt(orderIdStr);
 
-            orderQueue.completeOrder(orderId);
+            orderProcessor.completeOrder(orderId);
             updateOrderDisplay();
             statusLabel.setText("Order #" + orderId + " marked as completed");
         }

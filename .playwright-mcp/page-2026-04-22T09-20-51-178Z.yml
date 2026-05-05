@@ -1,0 +1,291 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoops — home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: 
+        - generic [ref=e7]: Scoops
+      - generic [ref=e8]:
+        - link "Menu" [ref=e9] [cursor=pointer]:
+          - /url: /menu
+        - link "Queue" [ref=e10] [cursor=pointer]:
+          - /url: /queue
+      - link "Order Now" [ref=e11] [cursor=pointer]:
+        - /url: /order
+        - text: Order Now
+        - generic [ref=e12]: 
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: Week of Apr 22 – Apr 28
+          - heading "The ice cream you wait for, ready when you are." [level=1] [ref=e20]:
+            - text: The ice cream
+            - text: you wait for,
+            - text: ready when you are.
+          - paragraph [ref=e21]: Pre-order this week's limited-run flavors, pick a pickup time, skip the line. Real scoops, real photography, no filler.
+          - generic [ref=e22]:
+            - link "Start an order" [ref=e23] [cursor=pointer]:
+              - /url: /order
+              - text: Start an order
+              - generic [ref=e24]: 
+            - link "See the menu" [ref=e25] [cursor=pointer]:
+              - /url: /menu
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - generic [ref=e28]: "5"
+              - generic [ref=e29]: Flavors this week
+            - generic [ref=e30]:
+              - generic [ref=e31]: 48h
+              - generic [ref=e32]: Churn to pickup
+            - generic [ref=e33]:
+              - generic [ref=e34]: 4.9★
+              - generic [ref=e35]: From 3,200+ reviews
+        - generic [ref=e36]:
+          - img "A stacked ice cream cone — the kind that makes you want to reserve one." [ref=e37]
+          - generic [ref=e38]:
+            - generic [ref=e39]: 
+            - generic [ref=e40]: New flavor drops Monday
+          - generic [ref=e42]: from $3.50
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: This week only
+          - heading "Five small-batch flavors" [level=2] [ref=e46]
+          - paragraph [ref=e47]: New drops every Monday. When they're gone, they're gone — back on rotation but not this week.
+        - generic [ref=e48]:
+          - article [ref=e49]:
+            - generic [ref=e50]:
+              - img "Rich chocolate sundae, close-up" [ref=e51]
+              - generic [ref=e52]:
+                - generic [ref=e53]: 
+                - generic [ref=e54]: This week only
+            - generic [ref=e55]:
+              - generic [ref=e56]: Deep
+              - heading "Chocolate" [level=3] [ref=e57]
+              - paragraph [ref=e58]: Single-origin 70% cacao. Intensely chocolatey without being sweet.
+              - generic [ref=e59]:
+                - generic [ref=e60]: $4.00
+                - link "Add to order" [ref=e61] [cursor=pointer]:
+                  - /url: /order
+                  - text: Add to order
+                  - generic [ref=e62]: 
+          - article [ref=e63]:
+            - generic [ref=e64]:
+              - img "Strawberry ice cream bars with fresh berries" [ref=e65]
+              - generic [ref=e66]:
+                - generic [ref=e67]: 
+                - generic [ref=e68]: This week only
+            - generic [ref=e69]:
+              - generic [ref=e70]: Summer
+              - heading "Strawberry" [level=3] [ref=e71]
+              - paragraph [ref=e72]: Pacific strawberries, hand-crushed into cream. Real fruit, nothing artificial.
+              - generic [ref=e73]:
+                - generic [ref=e74]: $3.75
+                - link "Add to order" [ref=e75] [cursor=pointer]:
+                  - /url: /order
+                  - text: Add to order
+                  - generic [ref=e76]: 
+          - article [ref=e77]:
+            - generic [ref=e78]:
+              - img "Mint chocolate chip ice cream with chocolate shards" [ref=e79]
+              - generic [ref=e80]:
+                - generic [ref=e81]: 
+                - generic [ref=e82]: This week only
+            - generic [ref=e83]:
+              - generic [ref=e84]: Refreshing
+              - heading "Mint Chocolate Chip" [level=3] [ref=e85]
+              - paragraph [ref=e86]: Fresh mint leaf steeped cold, folded with bitter chocolate shards.
+              - generic [ref=e87]:
+                - generic [ref=e88]: $4.25
+                - link "Add to order" [ref=e89] [cursor=pointer]:
+                  - /url: /order
+                  - text: Add to order
+                  - generic [ref=e90]: 
+          - article [ref=e91]:
+            - generic [ref=e92]:
+              - img "Cookie dough ice cream with chunks of dough" [ref=e93]
+              - generic [ref=e94]:
+                - generic [ref=e95]: 
+                - generic [ref=e96]: This week only
+            - generic [ref=e97]:
+              - generic [ref=e98]: Nostalgic
+              - heading "Cookie Dough" [level=3] [ref=e99]
+              - paragraph [ref=e100]: Brown butter dough chunked by hand through a buttermilk base. The one you remember.
+              - generic [ref=e101]:
+                - generic [ref=e102]: $4.50
+                - link "Add to order" [ref=e103] [cursor=pointer]:
+                  - /url: /order
+                  - text: Add to order
+                  - generic [ref=e104]: 
+      - generic [ref=e105]:
+        - generic [ref=e106]:
+          - generic [ref=e107]: Always available
+          - heading "The classics" [level=2] [ref=e108]
+          - paragraph [ref=e109]: The constants. Spun every morning, waiting on the counter whenever you stop by.
+        - generic [ref=e110]:
+          - article [ref=e111]:
+            - img "Vanilla ice cream in a waffle cone" [ref=e113]
+            - generic [ref=e114]:
+              - generic [ref=e115]: Classic
+              - heading "Vanilla" [level=3] [ref=e116]
+              - paragraph [ref=e117]: Madagascar vanilla bean, slow-churned — the one everything else is measured against.
+              - generic [ref=e118]:
+                - generic [ref=e119]: $3.50
+                - link "Add to order" [ref=e120] [cursor=pointer]:
+                  - /url: /order
+                  - text: Add to order
+                  - generic [ref=e121]: 
+          - article [ref=e122]:
+            - generic [ref=e123]:
+              - generic [ref=e124]: Make it yours
+              - heading "Build your own cone" [level=3] [ref=e125]
+              - paragraph [ref=e126]: Any flavor, any size, stack on as many toppings as you want. Your cone, your call.
+              - list [ref=e127]:
+                - listitem [ref=e128]:
+                  - generic [ref=e129]: 
+                  - text: 5 flavors to pick from
+                - listitem [ref=e130]:
+                  - generic [ref=e131]: 
+                  - text: 7 house-made toppings
+                - listitem [ref=e132]:
+                  - generic [ref=e133]: 
+                  - text: Ready 5 minutes after you order
+            - generic [ref=e134]:
+              - generic [ref=e135]: from $3.50
+              - link "Start building" [ref=e136] [cursor=pointer]:
+                - /url: /order
+                - text: Start building
+                - generic [ref=e137]: 
+      - generic [ref=e138]:
+        - generic [ref=e139]:
+          - generic [ref=e140]: The extras
+          - heading "Stack anything you like" [level=2] [ref=e141]
+          - paragraph [ref=e142]: Seven house-made toppings, mix and match without limits.
+        - generic [ref=e143]:
+          - generic [ref=e144]:
+            - generic [ref=e146]: 
+            - generic [ref=e147]:
+              - generic [ref=e148]: Sprinkles
+              - generic [ref=e149]: +$0.50
+          - generic [ref=e150]:
+            - generic [ref=e152]: 
+            - generic [ref=e153]:
+              - generic [ref=e154]: Nuts
+              - generic [ref=e155]: +$1.00
+          - generic [ref=e156]:
+            - generic [ref=e158]: 
+            - generic [ref=e159]:
+              - generic [ref=e160]: Marshmallow
+              - generic [ref=e161]: +$1.00
+          - generic [ref=e162]:
+            - generic [ref=e164]: 
+            - generic [ref=e165]:
+              - generic [ref=e166]: Chocolate Chips
+              - generic [ref=e167]: +$0.75
+          - generic [ref=e168]:
+            - generic [ref=e170]: 
+            - generic [ref=e171]:
+              - generic [ref=e172]: Caramel Drizzle
+              - generic [ref=e173]: +$0.75
+          - generic [ref=e174]:
+            - generic [ref=e176]: 
+            - generic [ref=e177]:
+              - generic [ref=e178]: Berries
+              - generic [ref=e179]: +$0.25
+          - generic [ref=e180]:
+            - generic [ref=e182]: 
+            - generic [ref=e183]:
+              - generic [ref=e184]: Waffle Pieces
+              - generic [ref=e185]: +$0.50
+      - generic [ref=e188]:
+        - generic [ref=e189]: Pre-order · skip the line
+        - heading "Your cone is waiting." [level=2] [ref=e190]
+        - paragraph [ref=e191]: Lock it in now — we'll start the moment you're close.
+        - link "Start your order" [ref=e192] [cursor=pointer]:
+          - /url: /order
+          - text: Start your order
+          - generic [ref=e193]: 
+  - contentinfo [ref=e194]:
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - link "Scoops" [ref=e198] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e199]: 
+            - generic [ref=e200]: Scoops
+          - paragraph [ref=e201]: Small-batch ice cream, pre-ordered and ready when you are. Handmade daily.
+          - form "Newsletter signup" [ref=e202]:
+            - generic [ref=e203]:
+              - generic [ref=e204]: Email
+              - textbox "Email" [ref=e205]:
+                - /placeholder: you@example.com
+            - button "Subscribe" [ref=e206] [cursor=pointer]:
+              - generic [ref=e207]: 
+          - generic [ref=e208]:
+            - link "Instagram" [ref=e209] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e210]: 
+            - link "TikTok" [ref=e211] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e212]: 
+            - link "X" [ref=e213] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e214]: 
+            - link "YouTube" [ref=e215] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e216]: 
+        - generic [ref=e217]:
+          - heading "Shop" [level=4] [ref=e218]
+          - list [ref=e219]:
+            - listitem [ref=e220]:
+              - link "Menu" [ref=e221] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e222]:
+              - link "Order now" [ref=e223] [cursor=pointer]:
+                - /url: /order
+            - listitem [ref=e224]:
+              - link "Queue status" [ref=e225] [cursor=pointer]:
+                - /url: /queue
+            - listitem [ref=e226]:
+              - link "Gift cards" [ref=e227] [cursor=pointer]:
+                - /url: /menu
+        - generic [ref=e228]:
+          - heading "Company" [level=4] [ref=e229]
+          - list [ref=e230]:
+            - listitem [ref=e231]:
+              - link "Our story" [ref=e232] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e233]:
+              - link "Locations" [ref=e234] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e235]:
+              - link "Press" [ref=e236] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e237]:
+              - link "Careers" [ref=e238] [cursor=pointer]:
+                - /url: /menu
+        - generic [ref=e239]:
+          - heading "Support" [level=4] [ref=e240]
+          - list [ref=e241]:
+            - listitem [ref=e242]:
+              - link "Help center" [ref=e243] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e244]:
+              - link "Contact" [ref=e245] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e246]:
+              - link "Accessibility" [ref=e247] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e248]:
+              - link "FAQ" [ref=e249] [cursor=pointer]:
+                - /url: /menu
+      - generic [ref=e250]:
+        - generic [ref=e251]:
+          - generic [ref=e252]: Kitchen open
+          - generic [ref=e254]: © 2026 Scoops · Handmade daily
+        - generic [ref=e255]:
+          - link "Privacy" [ref=e256] [cursor=pointer]:
+            - /url: "#"
+          - link "Terms" [ref=e257] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=e258]: v2.0

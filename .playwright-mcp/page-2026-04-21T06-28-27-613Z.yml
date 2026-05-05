@@ -1,0 +1,114 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoop home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e11]: Scoop
+        - generic [ref=e12]: Est. '26
+      - generic [ref=e13]:
+        - link "Order" [ref=e14] [cursor=pointer]:
+          - /url: /order
+          - generic [ref=e17]:
+            - img [ref=e18]
+            - generic [ref=e21]: Order
+        - link "Queue" [ref=e22] [cursor=pointer]:
+          - /url: /queue
+          - generic [ref=e24]:
+            - img [ref=e25]
+            - generic [ref=e30]: Queue
+        - link "Menu" [ref=e31] [cursor=pointer]:
+          - /url: /menu
+          - generic [ref=e33]:
+            - img [ref=e34]
+            - generic [ref=e36]: Menu
+      - link "Pre-order" [ref=e37] [cursor=pointer]:
+        - /url: /order
+        - img [ref=e38]
+        - text: Pre-order
+  - main [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - heading "Build your cone" [level=1] [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - img [ref=e48]
+              - text: ~3 min
+            - generic [ref=e51]: Kitchen open
+        - paragraph [ref=e53]: Choose a portion — we'll start churning the moment you submit.
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - button "Flavor step (completed)" [ref=e237]:
+              - img [ref=e238]
+              - generic [ref=e59]: Flavor
+            - button "Size step" [ref=e61]:
+              - generic [ref=e62]: "2"
+              - generic [ref=e63]: Size
+            - button "Toppings step" [ref=e65]:
+              - generic [ref=e66]: "3"
+              - generic [ref=e67]: Toppings
+            - button "Details step" [ref=e69]:
+              - generic [ref=e70]: "4"
+              - generic [ref=e71]: Details
+          - generic [ref=e241]:
+            - generic [ref=e242]:
+              - heading "Choose a size" [level=2] [ref=e243]
+              - paragraph [ref=e244]: Price scales — same quality in every portion.
+            - generic [ref=e245]:
+              - button "Small ×1 $3.75 One scoop, same joy" [ref=e246] [cursor=pointer]:
+                - img [ref=e248]
+                - generic [ref=e252]:
+                  - generic [ref=e253]: Small
+                  - generic [ref=e254]: ×1
+                - generic [ref=e255]: $3.75
+                - paragraph [ref=e256]: One scoop, same joy
+              - button "Medium ×1.25 $4.69 A proper treat" [ref=e257] [cursor=pointer]:
+                - img [ref=e259]
+                - generic [ref=e263]:
+                  - generic [ref=e264]: Medium
+                  - generic [ref=e265]: ×1.25
+                - generic [ref=e266]: $4.69
+                - paragraph [ref=e267]: A proper treat
+              - button "Large ×1.5 $5.63 Go big or go home" [ref=e268] [cursor=pointer]:
+                - img [ref=e270]
+                - generic [ref=e274]:
+                  - generic [ref=e275]: Large
+                  - generic [ref=e276]: ×1.5
+                - generic [ref=e277]: $5.63
+                - paragraph [ref=e278]: Go big or go home
+          - navigation [ref=e164]:
+            - button "Previous step" [ref=e165] [cursor=pointer]:
+              - img [ref=e166]
+              - text: Back
+            - button "Continue" [disabled] [ref=e168]:
+              - text: Continue
+              - img [ref=e169]
+        - complementary [ref=e171]:
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - generic [ref=e175]:
+                  - img [ref=e176]
+                  - text: Your cone
+                - generic [ref=e179]: Live preview
+              - img "Strawberry ice cream cone preview" [ref=e213]
+            - generic [ref=e191]:
+              - generic [ref=e192]:
+                - generic [ref=e193]: Flavor
+                - generic [ref=e194]: Strawberry
+              - generic [ref=e195]:
+                - generic [ref=e196]: Size
+                - generic [ref=e197]: —
+              - generic [ref=e198]:
+                - generic [ref=e199]: Toppings
+                - generic [ref=e200]: None yet
+            - generic [ref=e201]:
+              - generic [ref=e202]: Total
+              - generic [ref=e203]: $0.00
+  - contentinfo [ref=e204]:
+    - generic [ref=e205]: © 2026 Scoop · Handmade daily
+    - generic [ref=e206]:
+      - generic [ref=e207]: Kitchen open
+      - generic [ref=e209]: v2.0

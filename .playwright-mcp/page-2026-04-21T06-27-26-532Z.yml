@@ -1,0 +1,121 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoop home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e11]: Scoop
+        - generic [ref=e12]: Est. '26
+      - generic [ref=e13]:
+        - link "Order" [ref=e14] [cursor=pointer]:
+          - /url: /order
+          - generic [ref=e17]:
+            - img [ref=e18]
+            - generic [ref=e21]: Order
+        - link "Queue" [ref=e22] [cursor=pointer]:
+          - /url: /queue
+          - generic [ref=e24]:
+            - img [ref=e25]
+            - generic [ref=e30]: Queue
+        - link "Menu" [ref=e31] [cursor=pointer]:
+          - /url: /menu
+          - generic [ref=e33]:
+            - img [ref=e34]
+            - generic [ref=e36]: Menu
+      - link "Pre-order" [ref=e37] [cursor=pointer]:
+        - /url: /order
+        - img [ref=e38]
+        - text: Pre-order
+  - main [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - heading "Build your cone" [level=1] [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - img [ref=e48]
+              - text: ~3 min
+            - generic [ref=e51]: Kitchen open
+        - paragraph [ref=e53]: Up to you — we'll start churning the moment you submit.
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - button "Flavor step (completed)" [ref=e235]:
+              - img [ref=e236]
+              - generic [ref=e59]: Flavor
+            - button "Size step (completed)" [ref=e280]:
+              - img [ref=e281]
+              - generic [ref=e63]: Size
+            - button "Toppings step" [ref=e65]:
+              - generic [ref=e66]: "3"
+              - generic [ref=e67]: Toppings
+            - button "Details step" [ref=e69]:
+              - generic [ref=e70]: "4"
+              - generic [ref=e71]: Details
+          - generic [ref=e284]:
+            - generic [ref=e285]:
+              - heading "Stack your toppings" [level=2] [ref=e286]
+              - paragraph [ref=e287]: Pick any you like — or skip it.
+            - generic [ref=e288]:
+              - button "Sprinkles +$0.50" [ref=e289] [cursor=pointer]:
+                - img [ref=e291]
+                - generic [ref=e294]: Sprinkles
+                - generic [ref=e295]: +$0.50
+              - button "Nuts +$1.00" [ref=e296] [cursor=pointer]:
+                - img [ref=e298]
+                - generic [ref=e302]: Nuts
+                - generic [ref=e303]: +$1.00
+              - button "Marshmallow +$1.00" [ref=e304] [cursor=pointer]:
+                - img [ref=e306]
+                - generic [ref=e309]: Marshmallow
+                - generic [ref=e310]: +$1.00
+              - button "Chocolate Chips +$0.75" [ref=e311] [cursor=pointer]:
+                - img [ref=e313]
+                - generic [ref=e317]: Chocolate Chips
+                - generic [ref=e318]: +$0.75
+              - button "Caramel Drizzle +$0.75" [ref=e319] [cursor=pointer]:
+                - img [ref=e321]
+                - generic [ref=e324]: Caramel Drizzle
+                - generic [ref=e325]: +$0.75
+              - button "Berries +$0.25" [ref=e326] [cursor=pointer]:
+                - img [ref=e328]
+                - generic [ref=e332]: Berries
+                - generic [ref=e333]: +$0.25
+              - button "Waffle Pieces +$0.50" [ref=e334] [cursor=pointer]:
+                - img [ref=e336]
+                - generic [ref=e339]: Waffle Pieces
+                - generic [ref=e340]: +$0.50
+          - navigation [ref=e164]:
+            - button "Previous step" [ref=e165] [cursor=pointer]:
+              - img [ref=e166]
+              - text: Back
+            - button "Continue" [active] [ref=e168] [cursor=pointer]:
+              - text: Continue
+              - img [ref=e169]
+        - complementary [ref=e171]:
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - generic [ref=e175]:
+                  - img [ref=e176]
+                  - text: Your cone
+                - generic [ref=e179]: Live preview
+              - img "Mint Chocolate Chip ice cream cone preview" [ref=e213]
+            - generic [ref=e191]:
+              - generic [ref=e192]:
+                - generic [ref=e193]: Flavor
+                - generic [ref=e194]: Mint Chocolate Chip
+              - generic [ref=e195]:
+                - generic [ref=e196]: Size
+                - generic [ref=e197]: Large×1.5
+              - generic [ref=e198]:
+                - generic [ref=e199]: Toppings
+                - generic [ref=e200]: None yet
+            - generic [ref=e201]:
+              - generic [ref=e202]: Total
+              - generic [ref=e203]: $6.38
+  - contentinfo [ref=e204]:
+    - generic [ref=e205]: © 2026 Scoop · Handmade daily
+    - generic [ref=e206]:
+      - generic [ref=e207]: Kitchen open
+      - generic [ref=e209]: v2.0

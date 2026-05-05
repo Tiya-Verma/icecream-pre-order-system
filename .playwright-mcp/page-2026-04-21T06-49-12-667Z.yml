@@ -1,0 +1,202 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoop home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e11]: Scoop
+        - generic [ref=e12]: Est. '26
+      - generic [ref=e13]:
+        - link "Order" [ref=e14] [cursor=pointer]:
+          - /url: /order
+          - generic [ref=e16]:
+            - img [ref=e17]
+            - generic [ref=e20]: Order
+        - link "Queue" [ref=e21] [cursor=pointer]:
+          - /url: /queue
+          - generic [ref=e23]:
+            - img [ref=e24]
+            - generic [ref=e29]: Queue
+        - link "Menu" [ref=e30] [cursor=pointer]:
+          - /url: /menu
+          - generic [ref=e32]:
+            - img [ref=e33]
+            - generic [ref=e35]: Menu
+      - link "Pre-order" [ref=e36] [cursor=pointer]:
+        - /url: /order
+        - img [ref=e37]
+        - generic [ref=e39]: Pre-order
+  - main [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - img [ref=e46]
+            - text: Pre-orders live now · Skip the line
+          - heading "Small batch scoops, ready when you are." [level=1] [ref=e48]:
+            - text: Small batch scoops,
+            - text: ready when you are.
+          - paragraph [ref=e49]: Design your perfect cone in seconds — pick a flavor, stack toppings, tell us when you'll swing by. We'll hand it over the moment you walk in.
+          - generic [ref=e50]:
+            - link "Build your cone" [ref=e51] [cursor=pointer]:
+              - /url: /order
+              - text: Build your cone
+              - img [ref=e52]
+            - link "Browse the menu" [ref=e54] [cursor=pointer]:
+              - /url: /menu
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]: "0"
+              - generic [ref=e58]: Flavors
+            - generic [ref=e59]:
+              - generic [ref=e60]: "0"
+              - generic [ref=e61]: Done today
+            - generic [ref=e62]:
+              - generic [ref=e63]: 3 min
+              - generic [ref=e64]: Wait time
+        - img [ref=e66]
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - heading "The lineup" [level=2] [ref=e124]
+          - link "See the full menu" [ref=e125] [cursor=pointer]:
+            - /url: /menu
+            - text: See the full menu
+            - img [ref=e126]
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - img [ref=e131]
+            - generic [ref=e137]:
+              - generic [ref=e138]: Vanilla
+              - generic [ref=e139]: $3.50
+          - generic [ref=e140]:
+            - img [ref=e142]
+            - generic [ref=e151]:
+              - generic [ref=e152]: Chocolate
+              - generic [ref=e153]: $4.00
+          - generic [ref=e154]:
+            - img [ref=e156]
+            - generic [ref=e171]:
+              - generic [ref=e172]: Strawberry
+              - generic [ref=e173]: $3.75
+          - generic [ref=e174]:
+            - img [ref=e176]
+            - generic [ref=e189]:
+              - generic [ref=e190]: Mint Chocolate Chip
+              - generic [ref=e191]: $4.25
+          - generic [ref=e192]:
+            - img [ref=e194]
+            - generic [ref=e207]:
+              - generic [ref=e208]: Cookie Dough
+              - generic [ref=e209]: $4.50
+      - generic [ref=e212]:
+        - generic [ref=e213]:
+          - img [ref=e214]
+          - generic [ref=e216]: Sprinkles
+          - generic [ref=e217]: +$0.50
+        - generic [ref=e218]:
+          - img [ref=e219]
+          - generic [ref=e221]: Nuts
+          - generic [ref=e222]: +$1.00
+        - generic [ref=e223]:
+          - img [ref=e224]
+          - generic [ref=e226]: Marshmallow
+          - generic [ref=e227]: +$1.00
+        - generic [ref=e228]:
+          - img [ref=e229]
+          - generic [ref=e231]: Chocolate Chips
+          - generic [ref=e232]: +$0.75
+        - generic [ref=e233]:
+          - img [ref=e234]
+          - generic [ref=e236]: Caramel Drizzle
+          - generic [ref=e237]: +$0.75
+        - generic [ref=e238]:
+          - img [ref=e239]
+          - generic [ref=e241]: Berries
+          - generic [ref=e242]: +$0.25
+        - generic [ref=e243]:
+          - img [ref=e244]
+          - generic [ref=e246]: Waffle Pieces
+          - generic [ref=e247]: +$0.50
+        - generic [ref=e248]:
+          - img [ref=e249]
+          - generic [ref=e251]: Sprinkles
+          - generic [ref=e252]: +$0.50
+        - generic [ref=e253]:
+          - img [ref=e254]
+          - generic [ref=e256]: Nuts
+          - generic [ref=e257]: +$1.00
+        - generic [ref=e258]:
+          - img [ref=e259]
+          - generic [ref=e261]: Marshmallow
+          - generic [ref=e262]: +$1.00
+        - generic [ref=e263]:
+          - img [ref=e264]
+          - generic [ref=e266]: Chocolate Chips
+          - generic [ref=e267]: +$0.75
+        - generic [ref=e268]:
+          - img [ref=e269]
+          - generic [ref=e271]: Caramel Drizzle
+          - generic [ref=e272]: +$0.75
+        - generic [ref=e273]:
+          - img [ref=e274]
+          - generic [ref=e276]: Berries
+          - generic [ref=e277]: +$0.25
+        - generic [ref=e278]:
+          - img [ref=e279]
+          - generic [ref=e281]: Waffle Pieces
+          - generic [ref=e282]: +$0.50
+        - generic [ref=e283]:
+          - img [ref=e284]
+          - generic [ref=e286]: Sprinkles
+          - generic [ref=e287]: +$0.50
+        - generic [ref=e288]:
+          - img [ref=e289]
+          - generic [ref=e291]: Nuts
+          - generic [ref=e292]: +$1.00
+        - generic [ref=e293]:
+          - img [ref=e294]
+          - generic [ref=e296]: Marshmallow
+          - generic [ref=e297]: +$1.00
+        - generic [ref=e298]:
+          - img [ref=e299]
+          - generic [ref=e301]: Chocolate Chips
+          - generic [ref=e302]: +$0.75
+        - generic [ref=e303]:
+          - img [ref=e304]
+          - generic [ref=e306]: Caramel Drizzle
+          - generic [ref=e307]: +$0.75
+        - generic [ref=e308]:
+          - img [ref=e309]
+          - generic [ref=e311]: Berries
+          - generic [ref=e312]: +$0.25
+        - generic [ref=e313]:
+          - img [ref=e314]
+          - generic [ref=e316]: Waffle Pieces
+          - generic [ref=e317]: +$0.50
+      - generic [ref=e318]:
+        - heading "Three scoops, one minute." [level=2] [ref=e319]
+        - generic [ref=e320]:
+          - generic [ref=e323]:
+            - generic [ref=e324]: "01"
+            - heading "Design your cone" [level=3] [ref=e325]
+            - paragraph [ref=e326]: Five small-batch flavors, seven toppings, three sizes. Build it exactly your way in a few taps.
+          - generic [ref=e329]:
+            - generic [ref=e330]: "02"
+            - heading "Pick your pickup time" [level=3] [ref=e331]
+            - paragraph [ref=e332]: We start churning when you tell us to. No waiting in line, no melted first bites.
+          - generic [ref=e335]:
+            - generic [ref=e336]: "03"
+            - heading "Walk in, scoop out" [level=3] [ref=e337]
+            - paragraph [ref=e338]: Your name is on the counter the moment you arrive. Pay, grab, enjoy.
+      - generic [ref=e342]:
+        - heading "Your cone is waiting." [level=2] [ref=e343]
+        - paragraph [ref=e344]: Lock it in now — we'll start the moment you're close.
+        - link "Start your order" [ref=e345] [cursor=pointer]:
+          - /url: /order
+          - text: Start your order
+          - img [ref=e346]
+  - contentinfo [ref=e348]:
+    - generic [ref=e349]: © 2026 Scoop · Handmade daily
+    - generic [ref=e350]:
+      - generic [ref=e351]: Kitchen open
+      - generic [ref=e353]: v2.0

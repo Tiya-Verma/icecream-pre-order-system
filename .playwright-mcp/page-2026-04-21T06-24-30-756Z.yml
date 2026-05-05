@@ -1,0 +1,52 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoop home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e11]: Scoop
+        - generic [ref=e12]: Est. '26
+      - generic [ref=e13]:
+        - link "Order" [ref=e14] [cursor=pointer]:
+          - /url: /order
+          - generic [ref=e16]:
+            - img [ref=e17]
+            - generic [ref=e20]: Order
+        - link "Queue" [ref=e21] [cursor=pointer]:
+          - /url: /queue
+          - generic [ref=e23]:
+            - img [ref=e24]
+            - generic [ref=e29]: Queue
+        - link "Menu" [ref=e30] [cursor=pointer]:
+          - /url: /menu
+          - generic [ref=e33]:
+            - img [ref=e34]
+            - generic [ref=e36]: Menu
+      - link "Pre-order" [ref=e37] [cursor=pointer]:
+        - /url: /order
+        - img [ref=e38]
+        - text: Pre-order
+  - main [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - heading "The menu" [level=1] [ref=e45]
+          - link "Start building" [ref=e46] [cursor=pointer]:
+            - /url: /order
+            - text: Start building
+            - img [ref=e47]
+        - paragraph [ref=e49]: Everything we make is small batch, spun that morning, and served on a fresh waffle cone.
+      - generic [ref=e51]:
+        - generic [ref=e52]: 01 · Flavors
+        - heading "Five small-batch classics" [level=2] [ref=e53]
+      - generic [ref=e61]:
+        - generic [ref=e62]: 02 · Sizes
+        - heading "Three portions, zero judgement" [level=2] [ref=e63]
+      - generic [ref=e66]:
+        - generic [ref=e67]: 03 · Toppings
+        - heading "The add-on shelf" [level=2] [ref=e68]
+  - contentinfo [ref=e70]:
+    - generic [ref=e71]: © 2026 Scoop · Handmade daily
+    - generic [ref=e72]:
+      - generic [ref=e73]: Kitchen open
+      - generic [ref=e75]: v2.0

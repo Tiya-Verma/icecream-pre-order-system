@@ -2,6 +2,7 @@ package model;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.atomic.AtomicInteger;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import persistence.Writable;
@@ -11,7 +12,8 @@ import persistence.Writable;
  * information
  */
 public class Order implements Writable {
-    private static int nextOrderId = 1;
+    // AtomicInteger ensures thread-safe ID generation (safe for concurrent use in Spring Boot)
+    private static AtomicInteger nextOrderId = new AtomicInteger(1);
     private int orderId;
     private String customerName;
     private Flavor flavor;
@@ -28,7 +30,7 @@ public class Order implements Writable {
      * EFFECTS: creates an order with given details, initially not completed
      */
     public Order(String customerName, Flavor flavor, Size size, String pickupTime, int prepTime) {
-        this.orderId = nextOrderId++;
+        this.orderId = nextOrderId.getAndIncrement();
         this.customerName = customerName;
         this.flavor = flavor;
         this.toppings = new ArrayList<>();
@@ -141,13 +143,13 @@ public class Order implements Writable {
 
     // EFFECTS: returns the current nextOrderId value
     public static int getNextOrderId() {
-        return nextOrderId;
+        return nextOrderId.get();
     }
 
     // MODIFIES: this (static field)
     // EFFECTS: sets the nextOrderId to the given value
     public static void setNextOrderId(int id) {
-        nextOrderId = id;
+        nextOrderId.set(id);
     }
 
     // MODIFIES: this

@@ -1,0 +1,90 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Scoop home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e11]: Scoop
+        - generic [ref=e12]: Est. '26
+      - generic [ref=e13]:
+        - link "Order" [ref=e14] [cursor=pointer]:
+          - /url: /order
+          - generic [ref=e16]:
+            - img [ref=e17]
+            - generic [ref=e20]: Order
+        - link "Queue" [ref=e21] [cursor=pointer]:
+          - /url: /queue
+          - generic [ref=e23]:
+            - img [ref=e24]
+            - generic [ref=e29]: Queue
+        - link "Menu" [ref=e30] [cursor=pointer]:
+          - /url: /menu
+          - generic [ref=e32]:
+            - img [ref=e33]
+            - generic [ref=e35]: Menu
+      - link "Pre-order" [ref=e36] [cursor=pointer]:
+        - /url: /order
+        - img [ref=e37]
+        - text: Pre-order
+  - main [ref=e39]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - img [ref=e45]
+            - text: Pre-orders live now · Skip the line
+          - heading "Small batch scoops, ready when you are." [level=1] [ref=e47]:
+            - text: Small batch scoops,
+            - text: ready when you are.
+          - paragraph [ref=e48]: Design your perfect cone in seconds — pick a flavor, stack toppings, tell us when you'll swing by. We'll hand it over the moment you walk in.
+          - generic [ref=e49]:
+            - link "Build your cone" [ref=e50] [cursor=pointer]:
+              - /url: /order
+              - text: Build your cone
+              - img [ref=e51]
+            - link "Browse the menu" [ref=e53] [cursor=pointer]:
+              - /url: /menu
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - generic [ref=e56]: "0"
+              - generic [ref=e57]: Flavors
+            - generic [ref=e58]:
+              - generic [ref=e59]: "0"
+              - generic [ref=e60]: Done today
+            - generic [ref=e61]:
+              - generic [ref=e62]: 3 min
+              - generic [ref=e63]: Wait time
+        - img [ref=e65]
+      - generic [ref=e125]:
+        - heading "The lineup" [level=2] [ref=e126]
+        - link "See the full menu" [ref=e127] [cursor=pointer]:
+          - /url: /menu
+          - text: See the full menu
+          - img [ref=e128]
+      - generic [ref=e132]:
+        - heading "Three scoops, one minute." [level=2] [ref=e133]
+        - generic [ref=e134]:
+          - generic [ref=e137]:
+            - generic [ref=e138]: "01"
+            - heading "Design your cone" [level=3] [ref=e139]
+            - paragraph [ref=e140]: Five small-batch flavors, seven toppings, three sizes. Build it exactly your way in a few taps.
+          - generic [ref=e143]:
+            - generic [ref=e144]: "02"
+            - heading "Pick your pickup time" [level=3] [ref=e145]
+            - paragraph [ref=e146]: We start churning when you tell us to. No waiting in line, no melted first bites.
+          - generic [ref=e149]:
+            - generic [ref=e150]: "03"
+            - heading "Walk in, scoop out" [level=3] [ref=e151]
+            - paragraph [ref=e152]: Your name is on the counter the moment you arrive. Pay, grab, enjoy.
+      - generic [ref=e156]:
+        - heading "Your cone is waiting." [level=2] [ref=e157]
+        - paragraph [ref=e158]: Lock it in now — we'll start the moment you're close.
+        - link "Start your order" [ref=e159] [cursor=pointer]:
+          - /url: /order
+          - text: Start your order
+          - img [ref=e160]
+  - contentinfo [ref=e162]:
+    - generic [ref=e163]: © 2026 Scoop · Handmade daily
+    - generic [ref=e164]:
+      - generic [ref=e165]: Kitchen open
+      - generic [ref=e167]: v2.0

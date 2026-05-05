@@ -39,38 +39,21 @@ public class OrderQueue implements Writable {
      */
     public void addCompletedOrder(Order order) {
         completedOrders.add(order);
-        EventLog.getInstance().logEvent(new Event("Completed order with ID " 
-                        + order.getOrderId() 
+        EventLog.getInstance().logEvent(new Event("Completed order with ID "
+                        + order.getOrderId()
                             + " was added to completed orders."));
     }
 
-    /**
-     * REQUIRES: orderId corresponds to an existing pending order
-     * MODIFIES: this
-     * EFFECTS: marks the order with given ID as completed and moves it to completed
-     * orders
-     */
-    public void completeOrder(int orderId) {
-        Order orderToComplete = findOrderById(orderId);
-        if (orderToComplete != null) {
-            orderToComplete.markCompleted();
-            pendingOrders.remove(orderToComplete);
-            completedOrders.add(orderToComplete);
-        }
-        EventLog.getInstance().logEvent(new Event("Order with ID " + orderId + " was completed."));
+    // MODIFIES: this
+    // EFFECTS: removes the given order from the pending list (used by OrderProcessor)
+    void removePendingOrder(Order order) {
+        pendingOrders.remove(order);
     }
 
-    /**
-     * REQUIRES: orderId corresponds to an existing pending order
-     * MODIFIES: this
-     * EFFECTS: removes the order with given ID from the pending queue
-     */
-    public void cancelOrder(int orderId) {
-        Order orderToCancel = findOrderById(orderId);
-        if (orderToCancel != null) {
-            pendingOrders.remove(orderToCancel);
-        }
-        EventLog.getInstance().logEvent(new Event("Order with ID " + orderId + " was cancelled."));
+    // MODIFIES: this
+    // EFFECTS: moves the given order to the completed list (used by OrderProcessor)
+    void moveToCompleted(Order order) {
+        completedOrders.add(order);
     }
 
     /**
